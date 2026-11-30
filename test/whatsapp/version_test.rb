@@ -1,4 +1,3 @@
-# typed: true
 # frozen_string_literal: true
 
 require "test_helper"
@@ -6,6 +5,6 @@ require 'version'
 
 class VersionTest < Minitest::Test
   def test_that_it_has_a_version_number
-    assert_equal("1.2.0", WhatsappSdk::VERSION)
+    assert_equal("2.0.0", WhatsappSdk::VERSION)
   end
 end
